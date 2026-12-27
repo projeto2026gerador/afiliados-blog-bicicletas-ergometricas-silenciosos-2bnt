@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Bicicletas Ergométricas Silenciosos ou Compactos Sem Abrir Mão da Qualidade"
 description: "Descubra como economizar na compra de bicicletas ergométricas silenciosas ou compactas sem comprometer a qualidade. Análises detalhadas e dicas práticas para sua próxima compra."
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-bicicletas-ergometricas-silenciosos-ou-compactos-se.jpg"
+heroImage: "https://images.pexels.com/photos/6922152/pexels-photo-6922152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fitness"
   - "exercícios em casa"

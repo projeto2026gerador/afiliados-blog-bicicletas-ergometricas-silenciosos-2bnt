@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Bicicletas Ergométricas Silenciosos ou Compactos"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Bicicletas Ergométricas Silenciosos ou Compactos"
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-bicicletas-ergometricas-silencio.jpg"
+heroImage: "https://images.pexels.com/photos/7690211/pexels-photo-7690211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "exercícios físicos em casa"
   - "equipamentos de ginástica silenciosa"

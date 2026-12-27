@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Bicicletas Ergométricas Silenciosos ou Compactos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Bicicletas Ergométricas Silenciosos ou Compactos Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-bicicletas-ergometricas-silenciosos-ou-compactos-nos-ultimos-m.jpg"
+heroImage: "https://images.pexels.com/photos/7690211/pexels-photo-7690211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Equipamentos de Fitness Domésticos"

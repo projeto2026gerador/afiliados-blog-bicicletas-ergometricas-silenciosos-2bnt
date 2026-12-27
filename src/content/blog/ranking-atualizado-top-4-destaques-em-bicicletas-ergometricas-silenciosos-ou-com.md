@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 4 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos"
 description: "Ranking Atualizado: Top 4 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-4-destaques-em-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/6388450/pexels-photo-6388450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas"
   - "Treino em Casa"

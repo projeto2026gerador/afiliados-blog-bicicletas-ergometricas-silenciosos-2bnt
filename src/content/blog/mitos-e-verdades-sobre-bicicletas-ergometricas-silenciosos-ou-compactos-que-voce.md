@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Bicicletas Ergométricas Silenciosos ou Compactos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Bicicletas Ergométricas Silenciosos ou Compactos que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-bicicletas-ergometricas-silenciosos-ou-compactos-que-voce.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta ergométrica silenciosa"
   - "Bicicleta ergométrica compacta"

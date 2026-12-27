@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Bicicletas Ergométricas Silenciosos ou Compactos"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Bicicletas Ergométricas Silenciosos ou Compactos"
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-bicicletas-ergometricas-silenciosos-ou-c.jpg"
+heroImage: "https://images.pexels.com/photos/4162595/pexels-photo-4162595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "bikes compactas para casa"

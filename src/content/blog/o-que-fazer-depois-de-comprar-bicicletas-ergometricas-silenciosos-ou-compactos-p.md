@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Bicicletas Ergométricas Silenciosos ou Compactos: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Bicicletas Ergométricas Silenciosos ou Compactos: Primeiros Ajustes"
 pubDate: "2026-12-27"
-heroImage: "/images/o-que-fazer-depois-de-comprar-bicicletas-ergometricas-silenciosos-ou-compactos-p.jpg"
+heroImage: "https://images.pexels.com/photos/5878665/pexels-photo-5878665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosos ou Compactos"
   - "Ajustes Iniciais"
