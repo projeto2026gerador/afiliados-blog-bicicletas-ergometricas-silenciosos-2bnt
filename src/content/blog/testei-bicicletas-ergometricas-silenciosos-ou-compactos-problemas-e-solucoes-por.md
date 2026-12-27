@@ -2,7 +2,7 @@
 title: "Testei Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções por 30 Dias: O Que Realmente Importa"
 description: "Testei Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-bicicletas-ergometricas-silenciosos-ou-compactos-problemas-e-solucoes-por.jpg"
+heroImage: "https://images.pexels.com/photos/9545909/pexels-photo-9545909.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "exercícios em casa"
   - "equipamentos fitness"

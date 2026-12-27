@@ -2,7 +2,7 @@
 title: "Prós e Contras de Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções: A Verdade Sem Enrolação"
 description: "Prós e Contras de Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-bicicletas-ergometricas-silenciosos-ou-compactos-problemas-e-s.jpg"
+heroImage: "https://images.pexels.com/photos/6550860/pexels-photo-6550860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Fitness em Casa"

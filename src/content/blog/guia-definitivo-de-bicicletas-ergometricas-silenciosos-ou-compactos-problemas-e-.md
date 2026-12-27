@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-bicicletas-ergometricas-silenciosos-ou-compactos-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/8933584/pexels-photo-8933584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "bicicleta ergométrica compacta"

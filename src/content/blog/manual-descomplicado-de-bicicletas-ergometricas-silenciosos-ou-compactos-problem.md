@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções para Quem Tem Pressa"
 description: "Manual Descomplicado de Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-bicicletas-ergometricas-silenciosos-ou-compactos-problem.jpg"
+heroImage: "https://images.pexels.com/photos/4162595/pexels-photo-4162595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Compactas"

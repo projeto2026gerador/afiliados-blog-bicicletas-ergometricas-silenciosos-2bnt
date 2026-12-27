@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-bicicletas-ergometricas-silenciosos-ou-compactos-problemas.jpg"
+heroImage: "https://images.pexels.com/photos/6550860/pexels-photo-6550860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Exercícios Físicos Residenciais"

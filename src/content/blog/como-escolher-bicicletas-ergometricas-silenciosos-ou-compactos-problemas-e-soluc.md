@@ -2,7 +2,7 @@
 title: "Como Escolher Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-bicicletas-ergometricas-silenciosos-ou-compactos-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/4162578/pexels-photo-4162578.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "exercícios em casa"

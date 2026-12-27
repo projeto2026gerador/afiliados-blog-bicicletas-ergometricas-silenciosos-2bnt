@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções: 12 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Bicicletas Ergométricas Silenciosos ou Compactos problemas e soluções: 12 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-bicicletas-ergometricas-silenciosos-ou-compactos-proble.jpg"
+heroImage: "https://images.pexels.com/photos/6550868/pexels-photo-6550868.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas"
   - "Exercícios Físicos em Casa"
