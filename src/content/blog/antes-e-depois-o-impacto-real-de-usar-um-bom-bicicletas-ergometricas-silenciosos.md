@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos como escolher"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos como escolher"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-bicicletas-ergometricas-silenciosos.jpg"
+heroImage: "https://images.pexels.com/photos/38882512/pexels-photo-38882512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "antes"
   - "depois"

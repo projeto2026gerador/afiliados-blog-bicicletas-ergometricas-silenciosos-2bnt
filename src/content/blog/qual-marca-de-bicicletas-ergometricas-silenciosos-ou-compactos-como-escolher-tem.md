@@ -2,7 +2,7 @@
 title: "Qual Marca de Bicicletas Ergométricas Silenciosos ou Compactos como escolher Tem Melhor Assistência e Garantia?"
 description: "Descubra as melhores marcas de bicicletas ergométricas silenciosas e compactas do mercado. Saiba como escolher o modelo ideal com garantia e assistência."
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-bicicletas-ergometricas-silenciosos-ou-compactos-como-escolher-tem.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas ergométricas"
   - "marcas silenciosas"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Bicicletas Ergométricas Silenciosos ou Compactos como escolher Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Bicicletas Ergométricas Silenciosos ou Compactos como escolher Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-bicicletas-ergometricas-silenciosos-ou-compa.jpg"
+heroImage: "https://images.pexels.com/photos/4162580/pexels-photo-4162580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa compacta"
   - "exercícios em casa"

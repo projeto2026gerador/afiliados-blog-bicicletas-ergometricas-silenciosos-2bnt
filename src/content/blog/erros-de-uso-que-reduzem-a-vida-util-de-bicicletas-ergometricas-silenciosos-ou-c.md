@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Bicicletas Ergométricas Silenciosos ou Compactos como escolher"
 description: "Erros de Uso que Reduzem a Vida Útil de Bicicletas Ergométricas Silenciosos ou Compactos como escolher"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-bicicletas-ergometricas-silenciosos-ou-c.jpg"
+heroImage: "https://images.pexels.com/photos/6456007/pexels-photo-6456007.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Manutenção de Equipamentos Fitness"

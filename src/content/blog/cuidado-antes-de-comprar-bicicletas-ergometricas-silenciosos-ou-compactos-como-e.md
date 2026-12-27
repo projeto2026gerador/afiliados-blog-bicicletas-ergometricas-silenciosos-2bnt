@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Bicicletas Ergométricas Silenciosos ou Compactos como escolher: 7 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Bicicletas Ergométricas Silenciosos ou Compactos como escolher: 7 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-bicicletas-ergometricas-silenciosos-ou-compactos-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/7690211/pexels-photo-7690211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidado"
   - "antes"

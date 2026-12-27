@@ -2,7 +2,7 @@
 title: "4 Recursos Indispensáveis que Todo Bom Bicicletas Ergométricas Silenciosos ou Compactos como escolher Precisa Ter"
 description: "Descubra as características essenciais de uma excelente bicicleta ergométrica silenciosa ou compacta. Confira nossas dicas práticas, comparações e orientações ao comprar."
 pubDate: "2026-12-27"
-heroImage: "/images/4-recursos-indispensaveis-que-todo-bom-bicicletas-ergometricas-silenciosos-ou-co.jpg"
+heroImage: "https://images.pexels.com/photos/7690209/pexels-photo-7690209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "compacta"

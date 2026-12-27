@@ -2,7 +2,7 @@
 title: "Tendências de Bicicletas Ergométricas Silenciosos ou Compactos como escolher em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Bicicletas Ergométricas Silenciosos ou Compactos como escolher em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-bicicletas-ergometricas-silenciosos-ou-compactos-como-escolher-em-.jpg"
+heroImage: "https://images.pexels.com/photos/6388450/pexels-photo-6388450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tendencias"
   - "bicicletas"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos como escolher: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos como escolher: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-bicicletas-ergometricas-silenciosos-ou-compactos-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/4162580/pexels-photo-4162580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "exercícios em casa"
