@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Bicicletas Ergométricas Silenciosos ou Compactos comparativos Que Fazem Toda a Diferença no Uso"
 description: "Descubra os pequenos detalhes que transformam uma bicicleta ergométrica silenciosa e compacta na escolha perfeita para sua rotina fitness."
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-bicicletas-ergometricas-silenciosos-ou-compactos-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/6388517/pexels-photo-6388517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "pequenos"
   - "detalhes"

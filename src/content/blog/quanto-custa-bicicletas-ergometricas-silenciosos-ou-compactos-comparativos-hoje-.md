@@ -2,7 +2,7 @@
 title: "Quanto Custa Bicicletas Ergométricas Silenciosos ou Compactos comparativos Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Bicicletas Ergométricas Silenciosos ou Compactos comparativos Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-bicicletas-ergometricas-silenciosos-ou-compactos-comparativos-hoje-.jpg"
+heroImage: "https://images.pexels.com/photos/6388517/pexels-photo-6388517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "opções econômicas"

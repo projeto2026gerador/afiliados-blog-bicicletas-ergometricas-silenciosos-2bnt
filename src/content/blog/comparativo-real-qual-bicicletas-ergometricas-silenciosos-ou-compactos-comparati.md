@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Bicicletas Ergométricas Silenciosos ou Compactos comparativos Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Bicicletas Ergométricas Silenciosos ou Compactos comparativos Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-bicicletas-ergometricas-silenciosos-ou-compactos-comparati.jpg"
+heroImage: "https://images.pexels.com/photos/6388513/pexels-photo-6388513.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "fitness em casa"

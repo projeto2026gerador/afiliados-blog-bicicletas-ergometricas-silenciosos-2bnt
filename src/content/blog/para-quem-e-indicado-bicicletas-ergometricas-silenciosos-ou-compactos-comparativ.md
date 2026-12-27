@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Bicicletas Ergométricas Silenciosos ou Compactos comparativos? Descubra se Serve para Você"
 description: "Para Quem É Indicado Bicicletas Ergométricas Silenciosos ou Compactos comparativos? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-bicicletas-ergometricas-silenciosos-ou-compactos-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/6388450/pexels-photo-6388450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Bicicletas Compactas"

@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Bicicletas Ergométricas Silenciosos ou Compactos comparativos Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Bicicletas Ergométricas Silenciosos ou Compactos comparativos Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-bicicletas-ergometricas-silenciosos-ou-compactos-co.jpg"
+heroImage: "https://images.pexels.com/photos/7689295/pexels-photo-7689295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Bicicletas Ergométricas Compactas"

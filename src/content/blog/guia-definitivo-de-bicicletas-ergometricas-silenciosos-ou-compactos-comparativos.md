@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos comparativos: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos comparativos: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-bicicletas-ergometricas-silenciosos-ou-compactos-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/4162595/pexels-photo-4162595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta ergométrica silenciosa"
   - "bicicletas compactas"

@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos comparativos"
 description: "Descubra como um bom ergômetro silencioso ou compacto pode transformar sua rotina de exercícios. Vamos comparar opções e te ajudar a escolher o melhor modelo para você."
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-bicicletas-ergometricas-silenciosos.jpg"
+heroImage: "https://images.pexels.com/photos/4162595/pexels-photo-4162595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ergômetro silencioso"
   - "bicicleta ergométrica compacta"

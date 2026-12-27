@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Bicicletas Ergométricas Silenciosos ou Compactos comparativos Respondidas por Especialistas"
 description: "Saiba tudo sobre bicicletas ergométricas silenciosas e compactas. Descubra os modelos mais recomendados pelos especialistas."
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-bicicletas-ergometricas-silenciosos-ou-compactos-comp.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "bicicletas compactas"

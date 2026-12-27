@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Bicicletas Ergométricas Silenciosos ou Compactos comparativos na Prática — Veja o Veredito"
 description: "Descubra as diferenças entre bicicletas ergométricas silenciosas e compactas em um comparativo detalhado. Saiba quais são os prós e contras de cada tipo e faça a escolha certa para o seu espaço e estilo de vida."
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-bicicletas-ergometricas-silenciosos-ou-compactos-compar.jpg"
+heroImage: "https://images.pexels.com/photos/6388983/pexels-photo-6388983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Compactas"
