@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Bicicletas Ergométricas Silenciosos ou Compactos erros comuns Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Bicicletas Ergométricas Silenciosos ou Compactos erros comuns Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/35567435/pexels-photo-35567435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "equipamentos fitness"

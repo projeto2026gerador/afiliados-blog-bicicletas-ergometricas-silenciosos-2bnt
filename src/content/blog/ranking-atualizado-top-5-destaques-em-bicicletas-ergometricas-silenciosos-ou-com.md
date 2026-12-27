@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos erros comuns"
 description: "Ranking Atualizado: Top 5 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos erros comuns"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/7689294/pexels-photo-7689294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "saúde e bem-estar"

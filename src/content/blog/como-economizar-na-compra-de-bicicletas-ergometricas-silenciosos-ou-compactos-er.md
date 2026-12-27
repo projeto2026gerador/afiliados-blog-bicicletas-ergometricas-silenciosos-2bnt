@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Bicicletas Ergométricas Silenciosos ou Compactos erros comuns Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Bicicletas Ergométricas Silenciosos ou Compactos erros comuns Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-bicicletas-ergometricas-silenciosos-ou-compactos-er.jpg"
+heroImage: "https://images.pexels.com/photos/35567435/pexels-photo-35567435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "economizar dinheiro"

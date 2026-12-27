@@ -2,7 +2,7 @@
 title: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos erros comuns: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos erros comuns: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-bicicletas-ergometricas-silenciosos-ou-compactos-erros-comuns-cuid.jpg"
+heroImage: "https://images.pexels.com/photos/6389865/pexels-photo-6389865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "cuidados com o equipamento fitness"

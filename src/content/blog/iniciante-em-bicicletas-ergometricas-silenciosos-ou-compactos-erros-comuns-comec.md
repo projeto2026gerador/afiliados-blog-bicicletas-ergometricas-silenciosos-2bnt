@@ -2,7 +2,7 @@
 title: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos erros comuns? Comece por Este Roteiro Simples"
 description: "Descubra os erros comuns e dicas valiosas para quem está iniciando no mundo das bicicletas ergométricas silenciosas ou compactas."
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-bicicletas-ergometricas-silenciosos-ou-compactos-erros-comuns-comec.jpg"
+heroImage: "https://images.pexels.com/photos/6388517/pexels-photo-6388517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "exercícios em casa"

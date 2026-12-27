@@ -2,7 +2,7 @@
 title: "Prós e Contras de Bicicletas Ergométricas Silenciosos ou Compactos erros comuns: A Verdade Sem Enrolação"
 description: "Prós e Contras de Bicicletas Ergométricas Silenciosos ou Compactos erros comuns: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-bicicletas-ergometricas-silenciosos-ou-compactos-erros-comuns-.jpg"
+heroImage: "https://images.pexels.com/photos/4162580/pexels-photo-4162580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "pros"
   - "contras"
