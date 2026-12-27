@@ -2,7 +2,7 @@
 title: "5 Recursos Indispensáveis que Todo Bom Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas Precisa Ter"
 description: "Descubra os cinco recursos indispensáveis para uma bicicleta ergométrica silenciosa e compacta. Escolha a melhor marca com base em nossa análise detalhada."
 pubDate: "2026-12-27"
-heroImage: "/images/5-recursos-indispensaveis-que-todo-bom-bicicletas-ergometricas-silenciosos-ou-co.jpg"
+heroImage: "https://images.pexels.com/photos/5878658/pexels-photo-5878658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fitness doméstico"
   - "bicicletas ergométricas silenciosas"

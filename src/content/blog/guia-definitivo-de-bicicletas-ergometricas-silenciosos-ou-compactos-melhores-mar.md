@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-bicicletas-ergometricas-silenciosos-ou-compactos-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/6388462/pexels-photo-6388462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa compacta"
   - "melhor marca bicicletas ergométricas"

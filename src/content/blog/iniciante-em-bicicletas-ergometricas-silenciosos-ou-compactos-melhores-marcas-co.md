@@ -2,7 +2,7 @@
 title: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas? Comece por Este Roteiro Simples"
 description: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-bicicletas-ergometricas-silenciosos-ou-compactos-melhores-marcas-co.jpg"
+heroImage: "https://images.pexels.com/photos/7690212/pexels-photo-7690212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "bicicletas compactas"

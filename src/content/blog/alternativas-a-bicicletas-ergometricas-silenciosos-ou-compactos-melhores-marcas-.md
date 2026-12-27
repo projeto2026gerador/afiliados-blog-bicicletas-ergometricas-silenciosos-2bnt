@@ -2,7 +2,7 @@
 title: "Alternativas a Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-bicicletas-ergometricas-silenciosos-ou-compactos-melhores-marcas-.jpg"
+heroImage: "https://images.pexels.com/photos/4162595/pexels-photo-4162595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta ergométrica silenciosa"
   - "alternativas econômicas"

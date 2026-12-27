@@ -2,7 +2,7 @@
 title: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-bicicletas-ergometricas-silenciosos-ou-compactos-melhores-marcas-c.jpg"
+heroImage: "https://images.pexels.com/photos/8933584/pexels-photo-8933584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção bicicleta ergométrica silenciosa"
   - "dicas cuidados com equipamentos fitness"

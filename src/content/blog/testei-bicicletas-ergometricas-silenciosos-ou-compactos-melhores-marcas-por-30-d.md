@@ -2,7 +2,7 @@
 title: "Testei Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas por 30 Dias: O Que Realmente Importa"
 description: "Testei Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-bicicletas-ergometricas-silenciosos-ou-compactos-melhores-marcas-por-30-d.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosos"
   - "Compactos Melhores Marcas"

@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-bicicletas-ergometricas-silenciosos-ou-compactos-melh.jpg"
+heroImage: "https://images.pexels.com/photos/7689294/pexels-photo-7689294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas"
   - "Exercícios Físicos Residenciais"

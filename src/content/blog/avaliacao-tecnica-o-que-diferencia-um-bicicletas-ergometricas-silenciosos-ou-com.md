@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/7690212/pexels-photo-7690212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "exercícios em casa"
   - "equipamentos fitness"

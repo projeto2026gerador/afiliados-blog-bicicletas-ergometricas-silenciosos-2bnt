@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Bicicletas Ergométricas Silenciosos ou Compactos melhores marcas que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-bicicletas-ergometricas-silenciosos-ou-compactos-melhores.jpg"
+heroImage: "https://images.pexels.com/photos/38882512/pexels-photo-38882512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "exercícios físicos em casa"
