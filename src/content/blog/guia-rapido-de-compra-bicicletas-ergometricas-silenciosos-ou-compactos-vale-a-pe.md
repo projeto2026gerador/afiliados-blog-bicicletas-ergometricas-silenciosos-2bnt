@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-pe.jpg"
+heroImage: "https://images.pexels.com/photos/8933584/pexels-photo-8933584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "bicicletas ergométricas compactas"

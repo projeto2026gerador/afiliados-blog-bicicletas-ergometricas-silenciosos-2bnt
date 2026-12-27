@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Entrega Mais pelo Preço?"
 description: "Descubra qual é o melhor modelo de bicicleta ergométrica silenciosa ou compacta para você. Conheça as vantagens e desvantagens de cada opção em nosso comparativo completo."
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-pe.jpg"
+heroImage: "https://images.pexels.com/photos/6388983/pexels-photo-6388983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "opções compactas para bicicleta ergométrica"

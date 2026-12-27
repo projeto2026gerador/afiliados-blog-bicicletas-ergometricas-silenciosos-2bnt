@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 9 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos vale a pena"
 description: "Ranking Atualizado: Top 9 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-9-destaques-em-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/38882512/pexels-photo-38882512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Bicicletas Ergométricas Compactas"

@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Bicicletas Ergométricas Silenciosos ou Compactos vale a pena na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Bicicletas Ergométricas Silenciosos ou Compactos vale a pena na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "bicicletas compactas para casa"

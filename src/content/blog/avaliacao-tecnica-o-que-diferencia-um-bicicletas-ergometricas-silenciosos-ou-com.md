@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/6388983/pexels-photo-6388983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Bicicleta Profissional"

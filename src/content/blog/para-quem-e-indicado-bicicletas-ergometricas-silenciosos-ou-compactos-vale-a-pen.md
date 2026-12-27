@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Bicicletas Ergométricas Silenciosos ou Compactos vale a pena? Descubra se Serve para Você"
 description: "Para Quem É Indicado Bicicletas Ergométricas Silenciosos ou Compactos vale a pena? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-pen.jpg"
+heroImage: "https://images.pexels.com/photos/5878660/pexels-photo-5878660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "exercícios físicos em casa"

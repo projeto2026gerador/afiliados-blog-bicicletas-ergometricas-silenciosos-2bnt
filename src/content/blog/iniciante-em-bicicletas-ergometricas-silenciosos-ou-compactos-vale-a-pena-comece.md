@@ -2,7 +2,7 @@
 title: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos vale a pena? Comece por Este Roteiro Simples"
 description: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos vale a pena? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-pena-comece.jpg"
+heroImage: "https://images.pexels.com/photos/7690209/pexels-photo-7690209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Bicicletas Ergométricas Compactas"

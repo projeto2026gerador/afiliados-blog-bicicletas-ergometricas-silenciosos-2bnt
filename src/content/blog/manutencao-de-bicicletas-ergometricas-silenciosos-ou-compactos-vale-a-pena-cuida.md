@@ -2,7 +2,7 @@
 title: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos vale a pena: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos vale a pena: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-pena-cuida.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção bicicleta ergométrica"
   - "cuidados bicicleta silenciosa"

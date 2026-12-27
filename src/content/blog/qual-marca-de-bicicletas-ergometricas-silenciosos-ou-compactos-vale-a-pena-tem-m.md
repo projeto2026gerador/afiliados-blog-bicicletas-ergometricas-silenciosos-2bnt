@@ -2,7 +2,7 @@
 title: "Qual Marca de Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Bicicletas Ergométricas Silenciosos ou Compactos vale a pena Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-pena-tem-m.jpg"
+heroImage: "https://images.pexels.com/photos/3888101/pexels-photo-3888101.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ergométrica silenciosa"
   - "bicicleta compacta"

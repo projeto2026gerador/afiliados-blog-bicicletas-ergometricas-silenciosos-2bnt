@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos vale a pena"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-bicicletas-ergometricas-silenciosos.jpg"
+heroImage: "https://images.pexels.com/photos/6551418/pexels-photo-6551418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "treino silencioso"

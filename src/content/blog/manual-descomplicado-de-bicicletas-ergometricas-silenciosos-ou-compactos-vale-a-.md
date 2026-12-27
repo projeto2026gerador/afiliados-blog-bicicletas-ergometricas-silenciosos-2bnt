@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Bicicletas Ergométricas Silenciosos ou Compactos vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Bicicletas Ergométricas Silenciosos ou Compactos vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-bicicletas-ergometricas-silenciosos-ou-compactos-vale-a-.jpg"
+heroImage: "https://images.pexels.com/photos/5878673/pexels-photo-5878673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercício físico em casa"
