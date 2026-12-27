@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-bicicletas-ergometricas-silenciosos-ou-compactos-duvi.jpg"
+heroImage: "https://images.pexels.com/photos/6388983/pexels-photo-6388983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "exercícios em casa"

@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-bicicletas-ergometricas-silenciosos-ou-compactos-.jpg"
+heroImage: "https://images.pexels.com/photos/7690209/pexels-photo-7690209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "exercícios em casa"

@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-bicicletas-ergometricas-silenciosos-ou-compactos-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/35567435/pexels-photo-35567435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "bike estática compacta"

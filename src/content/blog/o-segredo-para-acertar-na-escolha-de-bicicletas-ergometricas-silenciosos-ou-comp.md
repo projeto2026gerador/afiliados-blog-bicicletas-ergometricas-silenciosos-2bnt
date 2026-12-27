@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Sem Depender de Vendedor"
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-bicicletas-ergometricas-silenciosos-ou-comp.jpg"
+heroImage: "https://images.pexels.com/photos/4162595/pexels-photo-4162595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "exercícios físicos"
   - "saúde e bem-estar"

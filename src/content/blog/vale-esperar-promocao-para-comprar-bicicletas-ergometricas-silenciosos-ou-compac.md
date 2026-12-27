@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes em 2026?"
 description: "Vale Esperar Promoção para Comprar Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes em 2026?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-bicicletas-ergometricas-silenciosos-ou-compac.jpg"
+heroImage: "https://images.pexels.com/photos/6388517/pexels-photo-6388517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercícios em casa"

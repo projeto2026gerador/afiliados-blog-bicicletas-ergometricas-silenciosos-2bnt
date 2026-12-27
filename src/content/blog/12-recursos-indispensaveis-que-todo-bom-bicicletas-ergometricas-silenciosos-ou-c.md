@@ -2,7 +2,7 @@
 title: "12 Recursos Indispensáveis que Todo Bom Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Precisa Ter"
 description: "12 Recursos Indispensáveis que Todo Bom Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/12-recursos-indispensaveis-que-todo-bom-bicicletas-ergometricas-silenciosos-ou-c.jpg"
+heroImage: "https://images.pexels.com/photos/6388983/pexels-photo-6388983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "bike fitness compacta"

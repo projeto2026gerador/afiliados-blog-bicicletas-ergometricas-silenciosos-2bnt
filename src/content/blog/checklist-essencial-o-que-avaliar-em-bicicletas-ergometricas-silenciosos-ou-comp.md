@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes Antes de Fechar Pedido"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-bicicletas-ergometricas-silenciosos-ou-comp.jpg"
+heroImage: "https://images.pexels.com/photos/38882512/pexels-photo-38882512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "exercícios em casa"

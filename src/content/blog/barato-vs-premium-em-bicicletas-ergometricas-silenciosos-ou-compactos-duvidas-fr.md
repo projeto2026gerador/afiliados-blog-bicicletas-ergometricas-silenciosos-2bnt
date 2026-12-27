@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-bicicletas-ergometricas-silenciosos-ou-compactos-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/32317379/pexels-photo-32317379.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Bicicleta Ergométrica Compacta"

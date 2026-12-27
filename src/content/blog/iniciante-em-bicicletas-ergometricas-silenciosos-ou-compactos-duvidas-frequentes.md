@@ -2,7 +2,7 @@
 title: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes? Comece por Este Roteiro Simples"
 description: "Iniciante em Bicicletas Ergométricas Silenciosos ou Compactos dúvidas frequentes? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-bicicletas-ergometricas-silenciosos-ou-compactos-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/6388517/pexels-photo-6388517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Bike Ergométrica Compacta"
