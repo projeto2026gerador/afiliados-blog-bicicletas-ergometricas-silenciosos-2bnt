@@ -2,7 +2,7 @@
 title: "Alternativas a Bicicletas Ergométricas Silenciosos ou Compactos guia de compra: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Bicicletas Ergométricas Silenciosos ou Compactos guia de compra: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-bicicletas-ergometricas-silenciosos-ou-compactos-guia-de-compra-o.jpg"
+heroImage: "https://images.pexels.com/photos/6388383/pexels-photo-6388383.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "exercício físico"
   - "alternativas à bicicleta ergométrica"

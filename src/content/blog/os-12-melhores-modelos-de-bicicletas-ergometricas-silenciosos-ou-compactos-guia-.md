@@ -2,7 +2,7 @@
 title: "Os 12 Melhores Modelos de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra com Ótimo Custo-Benefício"
 description: "Os 12 Melhores Modelos de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-12-melhores-modelos-de-bicicletas-ergometricas-silenciosos-ou-compactos-guia-.jpg"
+heroImage: "https://images.pexels.com/photos/7689295/pexels-photo-7689295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas Silenciosas"
   - "Equipamentos Fitness Compactos"

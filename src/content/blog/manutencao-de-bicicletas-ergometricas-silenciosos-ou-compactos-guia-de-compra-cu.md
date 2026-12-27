@@ -2,7 +2,7 @@
 title: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-bicicletas-ergometricas-silenciosos-ou-compactos-guia-de-compra-cu.jpg"
+heroImage: "https://images.pexels.com/photos/7689294/pexels-photo-7689294.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas"
   - "manutenção de equipamentos fitness"

@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra para Quem Tem Pressa"
 description: "Manual Descomplicado de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-bicicletas-ergometricas-silenciosos-ou-compactos-guia-de.jpg"
+heroImage: "https://images.pexels.com/photos/7690211/pexels-photo-7690211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "treino doméstico"

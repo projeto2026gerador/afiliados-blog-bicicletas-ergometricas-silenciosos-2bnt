@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos guia de compra"
 description: "Ranking Atualizado: Top 5 Destaques em Bicicletas Ergométricas Silenciosos ou Compactos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-bicicletas-ergometricas-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/6388462/pexels-photo-6388462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ranking"
   - "atualizado"

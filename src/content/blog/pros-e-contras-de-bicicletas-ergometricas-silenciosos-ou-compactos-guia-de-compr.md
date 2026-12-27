@@ -2,7 +2,7 @@
 title: "Prós e Contras de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra: A Verdade Sem Enrolação"
 description: "Prós e Contras de Bicicletas Ergométricas Silenciosos ou Compactos guia de compra: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-bicicletas-ergometricas-silenciosos-ou-compactos-guia-de-compr.jpg"
+heroImage: "https://images.pexels.com/photos/9545909/pexels-photo-9545909.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta ergométrica silenciosa"
   - "bicicleta ergométrica compacta"

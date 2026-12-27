@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Bicicletas Ergométricas Silenciosos ou Compactos guia de compra em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Bicicletas Ergométricas Silenciosos ou Compactos guia de compra em 2026? Análise Sincera"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-comprar-bicicletas-ergometricas-silenciosos-ou-compactos-guia-de-com.jpg"
+heroImage: "https://images.pexels.com/photos/5878660/pexels-photo-5878660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica silenciosa"
   - "bike compacta"
