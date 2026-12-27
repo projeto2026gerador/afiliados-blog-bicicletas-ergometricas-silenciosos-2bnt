@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Bicicletas Ergométricas Silenciosos ou Compactos manutenção: 3 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Bicicletas Ergométricas Silenciosos ou Compactos manutenção: 3 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-bicicletas-ergometricas-silenciosos-ou-compactos-manute.jpg"
+heroImage: "https://images.pexels.com/photos/38882512/pexels-photo-38882512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicletas ergométricas silenciosas"
   - "manutenção de equipamentos fitness"

@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos manutenção"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Bicicletas Ergométricas Silenciosos ou Compactos manutenção"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-bicicletas-ergometricas-silenciosos.jpg"
+heroImage: "https://images.pexels.com/photos/35567435/pexels-photo-35567435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicletas Ergométricas"
   - "Exercícios Físicos em Casa"

@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Bicicletas Ergométricas Silenciosos ou Compactos manutenção Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Bicicletas Ergométricas Silenciosos ou Compactos manutenção Sem Depender de Vendedor"
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-bicicletas-ergometricas-silenciosos-ou-comp.jpg"
+heroImage: "https://images.pexels.com/photos/16366501/pexels-photo-16366501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bicicleta ergométrica"
   - "exercícios físicos em casa"

@@ -2,7 +2,7 @@
 title: "Alternativas a Bicicletas Ergométricas Silenciosos ou Compactos manutenção: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Bicicletas Ergométricas Silenciosos ou Compactos manutenção: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-bicicletas-ergometricas-silenciosos-ou-compactos-manutencao-opcoe.jpg"
+heroImage: "https://images.pexels.com/photos/6388517/pexels-photo-6388517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "exercicios-casa"
   - "bicicleta-ergometrica-alternativas"

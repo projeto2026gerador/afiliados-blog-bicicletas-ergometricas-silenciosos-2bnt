@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Bicicletas Ergométricas Silenciosos ou Compactos manutenção Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Bicicletas Ergométricas Silenciosos ou Compactos manutenção Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-bicicletas-ergometricas-silenciosos-ou-compactos-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/6388974/pexels-photo-6388974.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fitness"
   - "bike ergométrica"

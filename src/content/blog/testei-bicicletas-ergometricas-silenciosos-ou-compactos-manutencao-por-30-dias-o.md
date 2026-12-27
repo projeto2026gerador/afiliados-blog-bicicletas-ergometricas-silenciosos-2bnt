@@ -2,7 +2,7 @@
 title: "Testei Bicicletas Ergométricas Silenciosos ou Compactos manutenção por 30 Dias: O Que Realmente Importa"
 description: "Testei Bicicletas Ergométricas Silenciosos ou Compactos manutenção por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-bicicletas-ergometricas-silenciosos-ou-compactos-manutencao-por-30-dias-o.jpg"
+heroImage: "https://images.pexels.com/photos/35567435/pexels-photo-35567435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Bicicleta Ergométrica Silenciosa"
   - "Bicicletas Ergométricas Compactas"

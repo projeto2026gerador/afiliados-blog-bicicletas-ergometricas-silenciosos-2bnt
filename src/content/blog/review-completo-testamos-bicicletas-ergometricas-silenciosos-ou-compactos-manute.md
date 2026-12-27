@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Bicicletas Ergométricas Silenciosos ou Compactos manutenção na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Bicicletas Ergométricas Silenciosos ou Compactos manutenção na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-bicicletas-ergometricas-silenciosos-ou-compactos-manute.jpg"
+heroImage: "https://images.pexels.com/photos/7689295/pexels-photo-7689295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fitness em casa"
   - "equipamentos de ginástica"
